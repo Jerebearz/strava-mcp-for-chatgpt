@@ -1,0 +1,6 @@
+# Set real values only in a private .dev.vars or Worker secrets after provider authorization.
+STRAVA_CLIENT_ID=
+STRAVA_CLIENT_SECRET=
+ALLOWED_STRAVA_ATHLETE_ID=
+# Copy ChatGPT's exact HTTPS redirect URI from the connection form.
+CHATGPT_REDIRECT_URI=

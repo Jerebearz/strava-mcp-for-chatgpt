@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.2.3",
+    "@modelcontextprotocol/server": "2.4.0",
+    "agents": "^0.32.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261011.1",
+    "@types/node": "^26.6.5",
+    "miniflare": "5.20261102.0-beta",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.3",
+    "wrangler": "^4.149.0"
+  },
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "name": "personal-strava-mcp",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit",
+    "bundle": "wrangler deploy --dry-run --outdir dist",
+    "deploy": "wrangler deploy",
+    "pretest": "npm run bundle"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
