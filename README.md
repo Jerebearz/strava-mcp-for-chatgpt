@@ -2,7 +2,7 @@
 
 A single-athlete, read-only TypeScript connector for the documented Strava v3 API. It runs as a Cloudflare Worker and uses Streamable HTTP at `/mcp`. Its production code reads from Strava on demand. Synthetic athletes and workouts live exclusively in the test suite.
 
-This is a source release of a working personal connector. Start with the included synthetic data tests. Before deploying against a real Strava account, obtain written authorization for this app's use of the Strava API and disclosure to ChatGPT. [Strava API policy](https://www.strava.com/legal/api_policy) · [Setup guide](https://fitness-connector-guides.orderlyorbit4.chatgpt.site/strava/)
+This is a source release of a working personal connector. Start with the included synthetic data tests. Before deploying against a real Strava account, obtain written authorization for this app's use of the Strava API and disclosure to ChatGPT. [Strava API policy](https://www.strava.com/legal/api_policy) · [Setup guide](https://byjeremycheung.com/fitness-connectors/strava/)
 
 ## Test the connector now
 
